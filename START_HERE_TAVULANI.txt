@@ -1,0 +1,23 @@
+TAVULANI — FIRST HARDENING INCREMENT
+
+Read these first:
+1. docs/INITIAL_AUDIT.md
+2. docs/INSTALL_AND_TEST.md
+3. docs/COMPETITOR_RESEARCH.md
+4. docs/PRODUCT_AND_ENGINEERING_ROADMAP.md
+
+This ZIP contains a small first round of code hardening and a rebrand to Tavulani (working candidate):
+- booking form CSRF token and server-side validation
+- safer session cookie settings
+- environment-based database configuration with local XAMPP fallbacks
+- old duplicate copies and diagnostic endpoints moved outside public/
+- uploaded image directory execution restrictions for Apache
+- PHP 8.0-compatible return type declarations for the active source
+
+Feature pack v2 adds database-backed support tickets, a support desk, housekeeping/operations tasks, property verification requests, basic platform health diagnostics, feature-flag controls and saved stays. Import database/migrations/002_platform_features.sql only after backing up and reviewing your database. This is still not production-ready: payment processing, full security testing, load testing, backup recovery, real monitoring and several integrations remain to be built and verified.
+
+Keep the project folder name `hotel-booking` for now; local URLs have not been changed.
+
+
+AI + VOICE ASSISTANT
+See docs/AI_ASSISTANT_SETUP.md. A role-aware assistant button is included for customer, accommodation, and Super Admin portal pages. Voice recognition depends on browser support and microphone permission. Configure AI_API_KEY, AI_API_BASE_URL, and AI_MODEL as server environment variables for provider-backed answers. The assistant does not make or confirm bookings itself.

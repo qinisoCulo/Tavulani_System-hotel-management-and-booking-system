@@ -1,0 +1,49 @@
+
+# Environment and secret configuration
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Dependencies
+vendor/
+node_modules/
+
+# Uploaded user content and backups
+uploads/
+storage/
+backups/
+*.sql
+*.sql.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Old working copies and local diagnostic scripts
+/dev_archive/
+
+# Local configuration and secrets anywhere in the project
+**/config/database.php
+**/config/database.local.php
+**/config/secrets.php
+**/.env
+**/.env.*
+!**/.env.example
+
+# Database exports and backups
+**/*.sql
+**/*.sql.gz
+**/*.dump
+**/*.bak
+
+# Dependencies and uploaded user files
+**/node_modules/
+**/vendor/
+**/uploads/
+**/storage/uploads/
+**/*.log
